@@ -1,0 +1,176 @@
+----Creating a new project------
+----All Required Prompts--------
+
+1. Create basic folder structure and architectur and let the cursor know the tech-stack.
+
+	You are a Principal Software Architect.
+
+	We are starting a brand-new software project.
+
+	Project Name:
+	ExpensePilot AI
+
+	Tagline:
+	Track Smart. Spend Smarter.
+
+	Project Goal:
+	Develop a modern full-stack web application that helps users manage personal expenses and recurring subscriptions.
+
+	The application should support:
+
+	* Expense Management
+	* Subscription Management
+	* Dashboard
+	* Currency Conversion
+	* Upcoming Renewal Tracking
+
+	Technology Stack
+
+	Backend:
+
+	* FastAPI
+	* SQLAlchemy
+	* SQLite
+	* Pydantic
+
+	Frontend:
+
+	* React
+	* Vite
+
+	This is Sprint 0.
+
+	**IMPORTANT:**
+	This project is part of an Enterprise AI Software Engineering Bootcamp.
+
+	The objective is to teach software engineering best practices incrementally.
+
+	Do NOT over-engineer the solution.
+
+	Keep Sprint 0 intentionally simple.
+
+	Do NOT include:
+
+	* Authentication
+	* Authorization
+	* Logging
+	* Exception Middleware
+	* Docker
+	* CI/CD
+	* Testing
+	* Alembic
+	* TypeScript
+	* Tailwind
+	* React Query
+	* Enterprise infrastructure
+
+	These features will be introduced in later sprints.
+
+	Do NOT generate code.
+
+	Your task is to produce:
+
+	1. Functional Requirements
+	2. Non-Functional Requirements
+	3. High-Level Architecture
+	4. Project Folder Structure
+	5. Development Roadmap
+	6. Sprint Planning
+	7. Assumptions
+	8. Deferred Features
+
+	Code quality is more important than speed.
+
+	Generate clean, readable, beginner-friendly architecture.
+
+	Prefer simplicity over cleverness.
+
+	Every component should be easy to understand because it will be used for teaching and refactoring during future sprints.
+
+	Do not generate any files.
+
+	Wait for my approval before generating the project scaffold.
+
+		
+2. Accept the Output given by cursor and proceed with folder structure creation in workspace.
+
+	Approved.
+
+	Proceed with **Phase 2 – Backend Scaffold** only.
+
+	Generate only the backend foundation.
+
+	Files to generate:
+
+	* app/main.py
+	* app/config.py
+	* app/database.py
+
+	Use the existing layered architecture:
+
+	* Routers
+	* Services
+	* Repositories
+	* Models
+	* Schemas
+
+	Implement only:
+
+	* FastAPI application startup
+	* Configuration loading using `pydantic-settings`
+	* SQLite database initialization
+	* SQLAlchemy engine and session management
+	* CORS configuration
+	* Health endpoint (`GET /health`)
+
+	Architecture Rules:
+
+	* Routers must not contain business logic.
+	* Services must not access HTTP objects.
+	* Repositories must only handle database access.
+	* Models must only define database tables.
+	* Keep one responsibility per file.
+
+	Do NOT generate:
+
+	* CRUD operations
+	* Expense or Subscription models
+	* Business logic
+	* Frontend code
+	* Authentication
+	* Logging
+	* Exception middleware
+	* Alembic
+	* Tests
+
+	Keep the implementation simple, readable, and suitable for teaching.
+
+	After generating the backend scaffold, stop and wait for my review before continuing.
+
+
+3. Approve a Single file from cursor
+	File: config.py
+
+	Status: ✅ Approved
+
+	Notes:
+	- Keep implementation as-is for Sprint 0.
+	- Revisit configuration validation in Sprint 2.
+	- Introduce environment-specific configuration in later sprints.
+	
+4. Create required model files
+
+	Proceed with Phase 3.
+
+	Generate the database models for:
+
+	- expense.py
+	- category.py
+	- budget.py
+
+	Requirements:
+	- SQLAlchemy 2.x typed models (Mapped, mapped_column)
+	- Proper relationships
+	- Matching Pydantic schemas
+	- Update model imports so init_db() creates all tables
+	- Follow enterprise coding standards and keep models free of business logic.

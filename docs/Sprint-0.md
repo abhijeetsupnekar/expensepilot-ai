@@ -221,9 +221,24 @@ Features planned for future bootcamp sprints:
 
 | Phase | Deliverable | Status |
 |-------|-------------|--------|
-| Phase 1 | Folder structure, empty packages, README, .gitignore, requirements.txt, docs | **Current** |
-| Phase 2 | Backend implementation (models → repositories → services → routers) | Pending approval |
-| Phase 3 | Frontend implementation (pages, components, API client) | Pending approval |
+| Phase 1 | Folder structure, empty packages, README, .gitignore, requirements.txt, docs | Complete |
+| Phase 2 | Backend foundation (config, database, main) | Complete |
+| Phase 3 | Models and schemas (category, expense, budget) | Complete |
+| Phase 4 | Repositories and services | Complete |
+| Phase 5 | Routers and API endpoints | Complete |
+| Phase 6 | Frontend (React + Vite, pages, API client) | Complete |
+| Phase 7 | Seed data, dashboard/currency APIs, polish, documentation | Complete |
+
+---
+
+## Phase 7 Additions
+
+- Default category seed data on first startup
+- `GET /api/dashboard` — monthly totals and budget progress
+- `GET /api/currency/rates` — static exchange rates
+- Frontend currency selector with converted amounts
+- Dashboard budget progress table
+- Updated README and dependency log
 
 ---
 
